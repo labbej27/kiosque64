@@ -12,7 +12,7 @@
 
 ## Fonctions
 
-- **Émulation Minitel (Vidéotex)** : texte, semi-graphiques joints et disjoints, 8 couleurs (ou niveaux de gris comme un Minitel 1), double hauteur, double largeur, double taille, inversion, soulignement, clignotement, masquage, rangée de service, mode rouleau, accents français.
+- **Émulation Minitel (Vidéotex)** : texte, semi-graphiques joints et disjoints, 8 couleurs (ou niveaux de gris comme un Minitel 1), double hauteur, double largeur, double taille, inversion, soulignement, clignotement, masquage, rangée de service, mode rouleau, accents français, jeux de caractères redéfinis (DRCS) pour les logos et images fines. Le terminal se présente aux serveurs comme « C64 » (identification ENQROM).
 - **Connexion directe par le réseau du C64 Ultimate**, sans modem ni passerelle : TCP brut, telnet ou **WebSocket** (`ws://`).
 - **Carnet d'adresses** : MiniPAVI et la passerelle LABBEJ27 (telnet), 3615 co.de, l'annuaire 3611 et joher.com (WebSocket), Retrocampus BBS, le BBS LABBEJ27, et n'importe quelle autre adresse.
 - **Terminal BBS** en PETSCII ou en ASCII.
@@ -136,7 +136,7 @@ Outils : `make`, `python3`, [cc65](https://github.com/cc65/cc65). Sur macOS : `b
 
 ## Features
 
-- **Minitel (Videotex) emulation**: text, joined and separated mosaics, 8 colours (or Minitel 1 style greys), double height/width/size, inverse, underline, blink, conceal, status row, scroll mode, French accents.
+- **Minitel (Videotex) emulation**: text, joined and separated mosaics, 8 colours (or Minitel 1 style greys), double height/width/size, inverse, underline, blink, conceal, status row, scroll mode, French accents, redefinable character sets (DRCS) for logos and fine pictures. The terminal identifies itself to servers as "C64" (ENQROM).
 - **Direct connection through the C64 Ultimate's network**, no modem or bridge: raw TCP, telnet or **WebSocket** (`ws://`).
 - **Phone book** with MiniPAVI and the LABBEJ27 gateway (telnet), 3615 co.de, the 3611 directory and joher.com (WebSocket), Retrocampus BBS, the LABBEJ27 BBS, and any other address.
 - **BBS terminal** in PETSCII or ASCII.
