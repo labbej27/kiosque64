@@ -493,7 +493,7 @@ static void do_pro(void)
 {
     if (pro_n == 1) {
         if (pro[0] == 0x7B)                       /* ENQROM : identification */
-            set_reply("\x01" "C64" "\x04", 5);    /* identifiant : Kiosque 64 */
+            set_reply("\x01" "Em6" "\x04", 5);    /* émulateur Kiosque 64 */
     } else if (pro_n == 2) {
         if (pro[0] == 0x69 || pro[0] == 0x6A) {   /* début / fin de fonction */
             unsigned char on = pro[0] == 0x69;
